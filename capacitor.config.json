@@ -1,0 +1,11 @@
+{
+  "appId": "com.itaitoker.talyayoga",
+  "appName": "טליה וקסבאום",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#F7F6F2"
+  }
+}

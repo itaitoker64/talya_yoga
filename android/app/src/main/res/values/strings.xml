@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">טליה וקסבאום</string>
+    <string name="title_activity_main">טליה וקסבאום</string>
+    <string name="package_name">com.itaitoker.talyayoga</string>
+    <string name="custom_url_scheme">com.itaitoker.talyayoga</string>
+</resources>

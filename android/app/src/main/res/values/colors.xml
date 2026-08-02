@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrors the web palette. These are the colours shown before the WebView
+     has painted anything, so they must match or the launch flashes. -->
+<resources>
+    <color name="appBackground">#F7F6F2</color>
+    <color name="colorPrimary">#F7F6F2</color>
+    <color name="colorPrimaryDark">#F7F6F2</color>
+    <color name="colorAccent">#6B7A5E</color>
+</resources>
